@@ -62,10 +62,10 @@ button:focus-visible{outline:3px solid var(--star);outline-offset:3px}
   <h1>MISI<br>BINTANG</h1>
   <p class="who" id="who"></p>
   <button class="btn" id="start">▶ MULAI</button>
-  <small>ketuk bintangnya · 10 level</small>
+  <small>tap bintangnya · 10 level</small>
 </div>
 
-<div id="hint" class="px">KETUK BINTANGNYA!</div>
+<div id="hint" class="px">TAP BINTANGNYA!</div>
 <div id="dlg" class="box"><div class="hd" id="dh"></div><div class="tx" id="dt"></div><div id="dimg"></div><button class="btn" id="next">LANJUT ▶</button></div>
 
 <div id="end"><div class="box">
@@ -85,19 +85,19 @@ const CONFIG={
   her:{accent:"#4da3ff", visor:"#7fe7ff"},    // warna astronot (Player 1 = kamu)
   me:{accent:"#ff6fa5", visor:"#ffc2dc"},   // Player 2 = dia
   reasons:[ // foto opsional: "photos/1.jpg"
-    {t:"Senyummu",x:"Cukup satu senyum darimu, hari terburukku pun jadi lebih ringan.",photo:""},
-    {t:"Momen biasa jadi istimewa",x:"Momen sekecil apapun bila bersamamu jadi kenangan yang ingin selalu kusimpan.",photo:""},
-    {t:"Tawamu",x:"Suara favoritku di seluruh alam semesta. Aku rela melakukan apa saja demi mendengarnya.",photo:""},
-    {t:"Kamu mau mendengarkan",x:"Kamu paham yang kukatakan dan yang tidak kukatakan, dan kamu tak pernah membuatku merasa kecil.",photo:""},
-    {t:"Kamu baik ke semua orang",x:"Caramu memperlakukan orang saat tak ada yang melihat adalah hal yang paling kukagumi.",photo:""},
-    {t:"Kamu membuatku berkembang",x:"Di dekatmu aku ingin jadi lebih baik, karena kamu percaya aku bisa.",photo:""},
-    {t:"Aku bisa jadi diriku sendiri",x:"Tanpa pura-pura. Kamu mencintai aku yang apa adanya, lengkap dengan kekuranganku.",photo:""},
-    {t:"Kekuatanmu",x:"Aku melihat betapa kerasnya kamu berusaha dan terus melangkah. Kamu menginspirasiku.",photo:""},
-    {t:"Kamu terasa seperti rumah",x:"Di mana pun kita berada, bersamamu aku merasa aman, tenang, dan tahu di mana aku seharusnya berada.",photo:""},
-    {t:"Karena kamu adalah kamu",x:"Bukan karena satu hal yang kamu lakukan, tapi karena seluruh dirimu. Kamu orang yang paling kubanggakan untuk dicintai.",photo:""}
+    {t:"Senyummu",x:"Lihat kamu senyum aja, hari terburukku langsung terasa lebih ringan.",photo:""},
+    {t:"Momen biasa jadi spesial",x:"Hal sesederhana apa pun, kalau sama kamu jadi kenangan yang pengen aku simpan terus.",photo:""},
+    {t:"Ketawamu",x:"Suara favoritku sejagat raya. Aku rela ngapain aja biar bisa denger kamu ketawa.",photo:""},
+    {t:"Kamu pendengar yang baik",x:"Kamu ngerti apa yang aku bilang dan yang nggak aku bilang, dan nggak pernah bikin aku merasa kecil.",photo:""},
+    {t:"Kamu baik ke semua orang",x:"Cara kamu memperlakukan orang pas nggak ada yang lihat, itu yang paling aku kagumi.",photo:""},
+    {t:"Kamu bikin aku berkembang",x:"Di dekat kamu aku pengen jadi lebih baik, soalnya kamu percaya aku bisa.",photo:""},
+    {t:"Aku bisa jadi diri sendiri",x:"Nggak perlu pura-pura. Kamu sayang sama aku apa adanya, lengkap sama kurangnya.",photo:""},
+    {t:"Kamu kuat banget",x:"Aku lihat sendiri seberapa keras kamu berjuang dan nggak pernah berhenti. Kamu inspirasi banget buat aku.",photo:""},
+    {t:"Kamu itu rumah",x:"Di mana pun kita berada, sama kamu aku ngerasa aman, tenang, dan di tempat yang tepat.",photo:""},
+    {t:"Karena kamu ya kamu",x:"Bukan cuma karena satu hal yang kamu lakuin, tapi karena semua yang ada di diri kamu. Kamu orang yang paling aku banggain buat disayang.",photo:""}
   ],
-  letter:"Happy Mensive, sayang ♥\nSemoga kamu bisa merasakan, walau sedikit, betapa berartinya kamu untukku.\nTerima kasih sudah menjadi dirimu.\nAku sayang kamu hari ini, dan lebih lagi esok hari.",
-  ask:"KIRIM CINTAKU", answer:"Aku sayang kamu. Selalu ♥"
+  letter:"Happy Mensive, sayang ♥\nSemoga kamu bisa ngerasain, walau cuma sedikit, seberapa berartinya kamu buat aku.\nMakasih ya udah jadi diri kamu.\nAku sayang kamu hari ini, dan besok bakal lebih lagi.",
+  ask:"KIRIM LOVE", answer:"Aku sayang kamu banget. Selalu ♥"
 };
 /* ============================================= */
 const $=id=>document.getElementById(id),C=CONFIG,R=C.reasons.slice(0,10),N=R.length;
