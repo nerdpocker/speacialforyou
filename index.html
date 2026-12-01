@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>ily angga</title>
+<title>Special For Kaye</title>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0d1b3e;--purple:#3a1c71;--pink:#ff6fa5;--star:#ffe66d;--white:#f4f1ff}
@@ -59,20 +59,20 @@ button:focus-visible{outline:3px solid var(--star);outline-offset:3px}
 <div id="hud"><div class="px" id="stars">★ 0/10</div></div>
 
 <div id="title">
-  <h1>STARFIELD<br>QUEST</h1>
+  <h1>MISI<br>BINTANG</h1>
   <p class="who" id="who"></p>
-  <button class="btn" id="start">▶ PRESS START</button>
-  <small>tap the stars · 10 levels</small>
+  <button class="btn" id="start">▶ MULAI</button>
+  <small>ketuk bintangnya · 10 level</small>
 </div>
 
-<div id="hint" class="px">TAP THE STAR!</div>
-<div id="dlg" class="box"><div class="hd" id="dh"></div><div class="tx" id="dt"></div><div id="dimg"></div><button class="btn" id="next">NEXT ▶</button></div>
+<div id="hint" class="px">KETUK BINTANGNYA!</div>
+<div id="dlg" class="box"><div class="hd" id="dh"></div><div class="tx" id="dt"></div><div id="dimg"></div><button class="btn" id="next">LANJUT ▶</button></div>
 
 <div id="end"><div class="box">
-  <h2 id="eh">LEVEL COMPLETE!</h2>
+  <h2 id="eh">LEVEL SELESAI!</h2>
   <ol id="rlist" style="display:none"></ol>
   <p id="letter"></p><p id="sig"></p>
-  <p id="score">LOVE: 999,999 / ∞</p>
+  <p id="score">CINTA: 999.999 / ∞</p>
   <button class="btn" id="ask"></button>
   <p id="msg" aria-live="polite"></p>
 </div></div>
@@ -80,24 +80,24 @@ button:focus-visible{outline:3px solid var(--star);outline-offset:3px}
 <script>
 /* ================= EDIT HERE ================= */
 const CONFIG={
-  herName:"Angga", myName:"Miaowy",
-  music:"",                                  // optional "song.mp3" in same folder
-  her:{accent:"#4da3ff", visor:"#7fe7ff"},    // astronaut colors (Player 1 = you)
-  me:{accent:"#ff6fa5", visor:"#ffc2dc"},   // Player 2 = her
-  reasons:[ // photo optional: "photos/1.jpg"
-    {t:"Your smile",x:"One smile from you and even my worst day gets lighter.",photo:""},
-    {t:"Ordinary moments, special",x:"A simple walk or late-night chat becomes a memory I want to keep.",photo:""},
-    {t:"Your laugh",x:"My favorite sound in the whole universe. I'd do almost anything to hear it.",photo:""},
-    {t:"You really listen",x:"You hear what I say and what I don't, and you never make me feel small.",photo:""},
-    {t:"You're kind to everyone",x:"How you treat people when no one is watching is what I admire most.",photo:""},
-    {t:"You help me grow",x:"Around you I want to be better, because you believe I can be.",photo:""},
-    {t:"I can be myself",x:"No acting, no pretending. You love the real me, flaws included.",photo:""},
-    {t:"Your strength",x:"I've seen how hard you work and how you keep going. You inspire me.",photo:""},
-    {t:"You feel like home",x:"Wherever we are, with you I feel safe, calm, and where I belong.",photo:""},
-    {t:"Because you're you",x:"Not for one thing you do, but for everything you are. You're the person I'm proudest to love.",photo:""}
+  herName:"Kaye", myName:"Maisie",
+  music:"",                                  // opsional "song.mp3" di folder yang sama
+  her:{accent:"#4da3ff", visor:"#7fe7ff"},    // warna astronot (Player 1 = kamu)
+  me:{accent:"#ff6fa5", visor:"#ffc2dc"},   // Player 2 = dia
+  reasons:[ // foto opsional: "photos/1.jpg"
+    {t:"Senyummu",x:"Cukup satu senyum darimu, hari terburukku pun jadi lebih ringan.",photo:""},
+    {t:"Momen biasa jadi istimewa",x:"Momen sekecil apapun bila bersamamu jadi kenangan yang ingin selalu kusimpan.",photo:""},
+    {t:"Tawamu",x:"Suara favoritku di seluruh alam semesta. Aku rela melakukan apa saja demi mendengarnya.",photo:""},
+    {t:"Kamu mau mendengarkan",x:"Kamu paham yang kukatakan dan yang tidak kukatakan, dan kamu tak pernah membuatku merasa kecil.",photo:""},
+    {t:"Kamu baik ke semua orang",x:"Caramu memperlakukan orang saat tak ada yang melihat adalah hal yang paling kukagumi.",photo:""},
+    {t:"Kamu membuatku berkembang",x:"Di dekatmu aku ingin jadi lebih baik, karena kamu percaya aku bisa.",photo:""},
+    {t:"Aku bisa jadi diriku sendiri",x:"Tanpa pura-pura. Kamu mencintai aku yang apa adanya, lengkap dengan kekuranganku.",photo:""},
+    {t:"Kekuatanmu",x:"Aku melihat betapa kerasnya kamu berusaha dan terus melangkah. Kamu menginspirasiku.",photo:""},
+    {t:"Kamu terasa seperti rumah",x:"Di mana pun kita berada, bersamamu aku merasa aman, tenang, dan tahu di mana aku seharusnya berada.",photo:""},
+    {t:"Karena kamu adalah kamu",x:"Bukan karena satu hal yang kamu lakukan, tapi karena seluruh dirimu. Kamu orang yang paling kubanggakan untuk dicintai.",photo:""}
   ],
-  letter:"I hope you felt even a little of how much you mean to me.\nThank you for being you.\nI love you today, and more tomorrow.",
-  ask:"SEND MY LOVE", answer:"I love you. Always ♥"
+  letter:"Happy Mensive, sayang ♥\nSemoga kamu bisa merasakan, walau sedikit, betapa berartinya kamu untukku.\nTerima kasih sudah menjadi dirimu.\nAku sayang kamu hari ini, dan lebih lagi esok hari.",
+  ask:"KIRIM CINTAKU", answer:"Aku sayang kamu. Selalu ♥"
 };
 /* ============================================= */
 const $=id=>document.getElementById(id),C=CONFIG,R=C.reasons.slice(0,10),N=R.length;
@@ -159,7 +159,7 @@ function loop(ts){requestAnimationFrame(loop);const dt=Math.min(.05,(ts-last)/10
   parts=parts.filter(q=>(q.l-=dt)>0);parts.forEach(q=>{q.vy+=140*dt;q.x+=q.vx*dt;q.y+=q.vy*dt;ctx.globalAlpha=Math.min(1,q.l*1.5);ctx.fillStyle=q.c;ctx.fillRect(Math.round(q.x),Math.round(q.y),P,P)});ctx.globalAlpha=1}
 requestAnimationFrame(loop);
 
-function burst(x,y,n){const cs=["#ffe66d","#ff6fa5","#7fe7ff","#f4f1ff"];for(let i=0;i<n;i++){const a=Math.random()*6.28,v=60+Math.random()*130;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-40,l:.9+Math.random()*.6,c:cs[i%4]})}}
+function burst(x,y,n){const cs=["#ffe66d","#ff6fa5","#7fe7ff","#f4f1ff"];for(let i=0;i<n;i++){const a=Math.random()*6.28,v=60+Math.random()*130;parts.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-40,l:.9+Math.random()*.6,c:cs[i%4]})}}
 
 /* sound */
 let AC,mute=false,bgm;
@@ -172,14 +172,14 @@ cv.addEventListener("pointerdown",e=>{if(st!=="play")return;const p=starPos();if
 addEventListener("keydown",e=>{if(e.code==="Space"||e.code==="Enter"){if(st==="play"){e.preventDefault();catchStar()}}});
 function spawn(){starT=0;st="play";$("hint").style.display="block"}
 function typeText(el,s){clearInterval(tm);let n=0;el.textContent="";tm=setInterval(()=>{el.textContent=s.slice(0,++n);if(n%3===0)beep(700,.03,0,"square");if(n>=s.length)clearInterval(tm)},28)}
-function openDlg(){st="dialog";const r=R[lvl];$("dh").textContent="★ REASON #"+(lvl+1)+": "+r.t.toUpperCase();$("dimg").innerHTML="";
+function openDlg(){st="dialog";const r=R[lvl];$("dh").textContent="★ ALASAN #"+(lvl+1)+": "+r.t.toUpperCase();$("dimg").innerHTML="";
   if(r.photo){const im=new Image();im.src=r.photo;im.alt=r.t;$("dimg").append(im)}
-  $("next").textContent=lvl===N-1?"FINISH ▶":"NEXT ▶";$("dlg").style.display="block";typeText($("dt"),r.x)}
+  $("next").textContent=lvl===N-1?"SELESAI ▶":"LANJUT ▶";$("dlg").style.display="block";typeText($("dt"),r.x)}
 $("dt").onclick=()=>{clearInterval(tm);$("dt").textContent=R[lvl].x};
 $("next").onclick=()=>{clearInterval(tm);$("dlg").style.display="none";lvl++;if(lvl>=N)finish();else spawn()};
 function finish(){st="end";done=true;[523,659,784,1047,784,1047].forEach((f,i)=>beep(f,.18,i*.14));for(let i=0;i<4;i++)setTimeout(()=>burst(W*(.2+Math.random()*.6),H*.15+Math.random()*H*.15,18),i*300);setTimeout(()=>showEnd(false),1400)}
 function showEnd(list){$("hint").style.display="none";$("dlg").style.display="none";clearInterval(tm);
-  if(list){st="end";done=true;lit=N;$("stars").textContent="★ "+N+"/"+N;const o=$("rlist");o.innerHTML="";R.forEach(r=>{const li=document.createElement("li");const b=document.createElement("b");b.textContent=r.t+": ";li.append(b,r.x);o.append(li)});o.style.display="block";$("eh").textContent="10 REASONS WHY I LOVE YOU"}
+  if(list){st="end";done=true;lit=N;$("stars").textContent="★ "+N+"/"+N;const o=$("rlist");o.innerHTML="";R.forEach(r=>{const li=document.createElement("li");const b=document.createElement("b");b.textContent=r.t+": ";li.append(b,r.x);o.append(li)});o.style.display="block";$("eh").textContent="10 ALASAN AKU SAYANG KAMU"}
   $("end").classList.add("on")}
 $("start").onclick=()=>{$("title").classList.add("gone");$("hud").classList.add("on");jingle(440);
   if(C.music){bgm=new Audio(C.music);bgm.loop=true;bgm.volume=.5;bgm.play().catch(()=>{})}
